@@ -1,1 +1,2 @@
-Welcome to the equivalent_exchange_api wiki!
+## データベース仕様
+- [[テーブル仕様]]
